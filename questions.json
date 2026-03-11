@@ -1,0 +1,228 @@
+{
+  "heading": "GSG4_Factors and Multiple",
+  "topics": [
+    {
+        "heading": "Factors and Multiple",
+        "questions": [
+{
+  "questionNo": 1,
+  "question": [
+    "Look at the tree of numbers and fill in the blank box:<br> <b>Factor of 54</b> = ______"
+  ],
+  "input": [""],
+  "image": "./assests/images/question/3.png",
+  "answer": ["9"]
+},
+{
+  "questionNo": 2,
+  "question": [
+    "Look at the tree of numbers and fill in the blank box:<br> <b> Multiple of 6 </b>= ______"
+  ],
+  "input": [""],
+  "image": "./assests/images/question/4.png",
+  "answer": ["24"]
+},
+{
+  "questionNo": 3,
+  "question": [
+    "Which number has exactly two factors?"
+  ],
+  "options": [
+    { "text": "13" },
+    { "text": "18" },
+    { "text": "24" },
+    { "text": "35" }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 4,
+  "question": [
+    "Which number is both a factor of 48 and a multiple of 4?"
+  ],
+  "options": [
+    { "text": "6" },
+    { "text": "20" },
+    { "text": "10" },
+    { "text": "12" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 5,
+  "question": [
+    "Which of the following is not a factor pair of 30?"
+  ],
+  "options": [
+    { "text": "3 and 10" },
+    { "text": "5 and 6" },
+    { "text": "2 and 15" },
+    { "text": "4 and 7" }
+  ],
+  "answer": 3
+},
+{
+  "questionNo": 6,
+  "question": [
+    "Which of the following is not a factor pair of 45?"
+  ],
+  "options": [
+    { "text": "5 and 9" },
+    { "text": "3 and 15" },
+    { "text": "6 and 8" },
+    { "text": "1 and 45" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 7,
+  "question": [
+    "Fill in the blanks.<br>The 6th multiple of 5 is ______."
+  ],
+  "input": [""],
+  "answer": ["30"]
+},
+{
+  "questionNo": 8,
+  "question": [
+    "Fill in the blanks.<br>The 9th multiple of 3 is ______."
+  ],
+  "input": [""],
+  "answer": ["27"]
+},
+{
+  "questionNo": 9,
+  "question": [
+    "Which pair of numbers has exactly three common factors?"
+  ],
+  "options": [
+    { "text": "12 and 18" },
+    { "text": "9 and 21" },
+    { "text": "8 and 20" },
+    { "text": "14 and 28" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 10,
+  "question": [
+    "Which pair of numbers has 1 as their only common factor?"
+  ],
+  "options": [
+    { "text": "15 and 25" },
+    { "text": "14 and 25" },
+    { "text": "12 and 16" },
+    { "text": "18 and 24" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 11,
+  "question": [
+    "If 4 is a factor of 20 and 20 is a factor of 60, which statement must be true?"
+  ],
+  "options": [
+    { "text": "4 is a factor of 60." },
+    { "text": "60 is a factor of 4." },
+    { "text": "20 is a multiple of 60." },
+    { "text": "4 is a multiple of 20." }
+  ],
+  "answer": 0
+},
+{
+  "questionNo": 12,
+  "question": [
+    "If 7 is a factor of 21 and 21 is a factor of 84, which statement must be true?"
+  ],
+  "options": [
+    { "text": "21 is a multiple of 84." },
+    { "text": "84 is a factor of 7." },
+    { "text": "7 is a factor of 84." },
+    { "text": "7 is a multiple of 21." }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 13,
+  "question": [
+    "Which number satisfies all of the following conditions?<br>It is a multiple of 5.<br>It is a factor of 100."
+  ],
+  "options": [
+    { "text": "12" },
+    { "text": "25" },
+    { "text": "15" },
+    { "text": "30" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 14,
+  "question": [
+    "Which number satisfies all of the following conditions?<br>It is a multiple of 8.<br>It is a factor of 96."
+  ],
+  "options": [
+    { "text": "12" },
+    { "text": "21" },
+    { "text": "24" },
+    { "text": "40" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 15,
+  "question": [
+    "Ethan says that since 4 is a factor of 28, 28 must be a multiple of 4.<br>Mia says that since 28 is a multiple of 7, 7 must be a factor of 28.<br>Who is correct?"
+  ],
+  "options": [
+    { "text": "Ethan only" },
+    { "text": "Mia only" },
+    { "text": "Both Ethan and Mia" },
+    { "text": "Neither Ethan nor Mia" }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 16,
+  "question": [
+    "Noah says that since 27 is a multiple of 9, 9 must be a multiple of 27.<br>Ava says that since 3 is a factor of 27, 27 must be a multiple of 3.<br>Who is correct?"
+  ],
+  "options": [
+    { "text": "Noah only" },
+    { "text": "Ava only" },
+    { "text": "Both Noah and Ava" },
+    { "text": "Neither Noah nor Ava" }
+  ],
+  "answer": 1
+},
+{
+  "questionNo": 17,
+  "question": [
+    "Which of the following statements is false?"
+  ],
+  "options": [
+    { "text": "The 4th multiple of 6 is also a multiple of 3." },
+    { "text": "The 5th multiple of 9 is a factor of 45." },
+    { "text": "The 7th multiple of 8 is not a multiple of 4." },
+    { "text": "A number can be a multiple of 10 and also a multiple of 5." }
+  ],
+  "answer": 2
+},
+{
+  "questionNo": 18,
+  "question": [
+    "Which of the following statements is false?"
+  ],
+  "options": [
+    { "text": "The 3rd multiple of 7 is a factor of 21." },
+    { "text": "The 6th multiple of 4 is not a multiple of 2." },
+    { "text": "The 8th multiple of 5 is a factor of 40." },
+    { "text": "A number can be a multiple of 15 and also a multiple of 3." }
+  ],
+  "answer": 1
+}
+]
+
+
+      }
+  ]
+}
